@@ -1,0 +1,5 @@
+P001,David Brown,david@email.com,pass123,PATIENT,35,A+,Hypertension
+P002,Emma Wilson,emma@email.com,pass456,PATIENT,28,O-,None
+D001,Alice Smith,alice@hospital.com,doc123,DOCTOR,Cardiology,Mon-Fri 09:00-17:00,150.0
+D002,Bob Johnson,bob@hospital.com,doc456,DOCTOR,Neurology,Mon-Thu 10:00-16:00,200.0
+D003,Carol White,carol@hospital.com,doc789,DOCTOR,General Practice,Tue-Sat 08:00-14:00,100.0
